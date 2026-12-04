@@ -3,6 +3,10 @@
   "framework": null,
   "outputDirectory": ".",
   "cleanUrls": true,
+  "redirects": [
+    { "source": "/keynote", "destination": "/keynote-speakers", "permanent": true },
+    { "source": "/speakers", "destination": "/keynote-speakers", "permanent": true }
+  ],
   "rewrites": [
     { "source": "/assets/(.*)", "destination": "/public/assets/$1" }
   ]
