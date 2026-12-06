@@ -45,3 +45,15 @@ body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:99;bac
 
 /* Keep every committee portrait the same compact size as Samapika Das Biswas's image. */
 .committee-photo{display:block;width:140px;height:140px;object-fit:cover;object-position:top center;flex:0 0 140px;border:3px solid #fff;border-radius:22px;box-shadow:0 8px 22px rgba(8,56,60,.14);background:#eaf7f0}
+
+/* Present each committee role, member details and portrait as one spaced card. */
+.committee-list{max-width:940px;margin:36px auto 0;display:flex;flex-direction:column;gap:24px}
+.committee-item{padding:24px 28px;border:1px solid #d5e8e0;border-radius:22px;background:rgba(255,255,255,.94);box-shadow:0 12px 32px rgba(7,45,50,.08)}
+.committee-pos{margin:0 0 14px;font:700 18px/1.35 "Space Grotesk",sans-serif;color:#0b66a8;letter-spacing:.01em}
+.committee-person{display:flex;align-items:center;justify-content:space-between;gap:24px}
+.committee-info{flex:1;min-width:0}
+.committee-name{margin:0;font:700 23px/1.28 "Space Grotesk",sans-serif;letter-spacing:-.02em;color:#07564c}
+.committee-affil{margin:6px 0 0;font-size:15px;font-weight:500;line-height:1.5;color:#4f6873}
+.committee-sublist{display:flex;flex-direction:column;gap:16px}
+.committee-sublist .committee-person+.committee-person{padding-top:16px;border-top:1px solid #e4f1eb}
+@media(max-width:600px){.committee-list{gap:16px;margin-top:26px}.committee-item{padding:18px 16px;border-radius:18px}.committee-person{align-items:flex-start;gap:14px}.committee-photo{width:112px;height:112px;flex-basis:112px;border-radius:18px}.committee-name{font-size:18px}.committee-affil{font-size:14px}.committee-pos{font-size:16px;margin-bottom:10px}}
