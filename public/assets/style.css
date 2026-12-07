@@ -57,3 +57,5 @@ body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:99;bac
 .committee-sublist{display:flex;flex-direction:column;gap:16px}
 .committee-sublist .committee-person+.committee-person{padding-top:16px;border-top:1px solid #e4f1eb}
 @media(max-width:600px){.committee-list{gap:16px;margin-top:26px}.committee-item{padding:18px 16px;border-radius:18px}.committee-person{align-items:flex-start;gap:14px}.committee-photo{width:112px;height:112px;flex-basis:112px;border-radius:18px}.committee-name{font-size:18px}.committee-affil{font-size:14px}.committee-pos{font-size:16px;margin-bottom:10px}}
+
+.committee-name-link{text-decoration:underline;text-decoration-color:rgba(11,102,168,.45);text-underline-offset:3px}.committee-name-link:hover{color:#0b66a8;text-decoration-color:currentColor}
